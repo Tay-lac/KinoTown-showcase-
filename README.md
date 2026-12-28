@@ -4,6 +4,10 @@ A Windows app that turns an idea into a finished animated short video. It handle
 
 **Website:** [kinotown.com](https://kinotown.com) · **Status:** in development, not on sale yet
 
+[![Watch the 60-second KinoTown demo](images/demo-preview.jpg)](video/KinoTown_demo.mp4)
+
+**[Watch the 60-second demo](video/KinoTown_demo.mp4)**
+
 ![The KinoTown dashboard, an animated town where every channel is a house](images/shot-town.png)
 
 *Channels and numbers in the screenshots are samples.*
